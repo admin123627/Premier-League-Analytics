@@ -13,7 +13,7 @@ DATA_DIR.mkdir(exist_ok=True)
 # Connect to PostgreSQL
 conn = psycopg2.connect(
     dbname="csc343h-ranacha1",
-    user="ranacha1"
+    user="ranacha1",
     password=""
 )
 
